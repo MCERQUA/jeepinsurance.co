@@ -41,7 +41,7 @@ SEO: sitemap.ts, robots.ts, and public/llms.txt all updated to
   https://jeepinsurance.co with off-road tour/rental keywords.
 
 Contact (canonical): Phone 844-967-5247 (tel:+18449675247),
-  Email josh@contractorschoiceagency.com, HQ 12220 E Riggs Rd, Chandler, AZ 85249.
+  Email josh@contractorschoiceagency.com, HQ 12220 E Riggs Rd, Suite #104, Chandler, AZ 85249.
 
 Testimonials: REMOVED — TESTIMONIALS array deleted from site.ts, Testimonials
   section removed from homepage, Testimonials.tsx component deleted.
