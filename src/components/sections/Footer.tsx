@@ -76,6 +76,7 @@ export function Footer() {
           <p className="font-body text-xs text-white/50">
             © {new Date().getFullYear()} {SITE.name}. NPN #{SITE.npn}. Licensed in all 50 states.
           </p>
+          <p className="font-body text-xs text-white/50">A Contractors Choice Agency brand</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="font-body text-xs text-white/50 hover:text-white/70 transition-colors">Privacy</Link>
             <Link href="/terms" className="font-body text-xs text-white/50 hover:text-white/70 transition-colors">Terms</Link>
